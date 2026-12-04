@@ -1,0 +1,62 @@
+# Central configuration for the TSL recognition project.
+# Every script reads this file; override with --config or CLI flags.
+
+paths:
+  raw_dir: data/DICTIONERY            # signer-only tree (NO definition slide)
+  manifest: artifacts/dataset_manifest.csv
+  labels: artifacts/dataset_labels.csv
+  quality_report: artifacts/dataset_quality_report.md
+  review_dir: dataset_review
+  features_dir: artifacts/landmarks_norm
+  features_full: artifacts/landmarks_full
+  models_dir: artifacts/models_full
+  models_full: artifacts/models_full
+  reports_dir: artifacts/reports
+
+features:
+  detector: mediapipe_tasks          # mediapipe_tasks | holistic
+  pose_model: frontend/public/models/pose_landmarker_lite.task
+  hand_model: frontend/public/models/hand_landmarker.task
+  seq_len: 64
+  extract_max_frames: 32
+  full_extract_max_frames: 10             # evenly sampled frames per clip (cost driver)
+  min_detection_confidence: 0.3
+  min_tracking_confidence: 0.3
+  # feature layout version is stored with every cached file
+  version: 1
+
+training:
+  min_takes: 2                       # only classes with >= 2 recordings enter the classifier
+  backbone: cnn_bigru                # cnn_bigru | bigru | cnn
+  hidden: 128
+  embedding_dim: 128
+  dropout: 0.35
+  batch_size: 32
+  epochs: 120
+  lr: 0.001
+  weight_decay: 0.0001
+  label_smoothing: 0.1
+  early_stopping_patience: 25
+  seed: 42
+  num_workers: 0
+  # augmentation (training split only)
+  aug_translate: 0.03
+  aug_scale: 0.05
+  aug_rotate_deg: 8.0
+  aug_noise: 0.006
+  aug_frame_dropout: 0.10
+  aug_time_warp: 0.15
+  aug_pose_dropout: 0.0
+  aug_hand_dropout: 0.0
+
+rejection:
+  min_confidence: 0.55
+  min_margin: 0.15
+  max_entropy: 1.8
+
+serving:
+  host: 127.0.0.1
+  port: 8000
+  window_seconds: 3.0
+  infer_interval_ms: 400
+  cooldown_ms: 1200

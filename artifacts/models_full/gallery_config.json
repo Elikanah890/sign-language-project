@@ -1,0 +1,10 @@
+{
+  "n_gallery": 6962,
+  "n_classes": 6962,
+  "embedding_dim": 128,
+  "sim_threshold": 0.95,
+  "margin_threshold": 0.0,
+  "metric": "cosine",
+  "index": "faiss.IndexFlatIP",
+  "note": "full dictionary; one reference per sign; stricter 0.95 similarity threshold"
+}

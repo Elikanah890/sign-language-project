@@ -1,0 +1,6 @@
+{
+  "min_confidence": 1.0,
+  "min_margin": 0.8,
+  "max_entropy": 0.2,
+  "temperature": 0.020003483713671912
+}

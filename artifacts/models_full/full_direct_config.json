@@ -1,0 +1,7 @@
+{
+  "n_clips": 6962,
+  "seq_len": 10,
+  "dim": 1674,
+  "index": "faiss.IndexFlatIP",
+  "match": "presence-aligned per-hand cosine; see src/direct_match.py"
+}

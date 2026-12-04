@@ -1,0 +1,450 @@
+{
+  "version": "1",
+  "feature_version": 1,
+  "seq_len": 64,
+  "feature_dim": 169,
+  "n_classes": 50,
+  "backbone": "cnn_bigru",
+  "labels": [
+    {
+      "index": 0,
+      "class_key": "karatasi|",
+      "label_id": "karatasi-b07fd47eda",
+      "sw": "karatasi",
+      "en": "paper",
+      "n_takes": 3
+    },
+    {
+      "index": 1,
+      "class_key": "haraka|",
+      "label_id": "haraka-99da4b5c69",
+      "sw": "haraka",
+      "en": "haste; hurry",
+      "n_takes": 3
+    },
+    {
+      "index": 2,
+      "class_key": "chui|",
+      "label_id": "chui-afaf7f1d7b",
+      "sw": "chui",
+      "en": "leopard",
+      "n_takes": 3
+    },
+    {
+      "index": 3,
+      "class_key": "hamira|",
+      "label_id": "hamira-7336534b93",
+      "sw": "hamira",
+      "en": "yeast",
+      "n_takes": 3
+    },
+    {
+      "index": 4,
+      "class_key": "umande|",
+      "label_id": "umande-9342d16e58",
+      "sw": "umande",
+      "en": "dew",
+      "n_takes": 3
+    },
+    {
+      "index": 5,
+      "class_key": "kufuli|",
+      "label_id": "kufuli-b6e7cb4fa5",
+      "sw": "kufuli",
+      "en": "padlock",
+      "n_takes": 3
+    },
+    {
+      "index": 6,
+      "class_key": "latitudo|",
+      "label_id": "latitudo-23b1b9696d",
+      "sw": "latitudo",
+      "en": "latitude",
+      "n_takes": 3
+    },
+    {
+      "index": 7,
+      "class_key": "buruza|",
+      "label_id": "buruza-2e9b1f30a8",
+      "sw": "buruza",
+      "en": "drag",
+      "n_takes": 3
+    },
+    {
+      "index": 8,
+      "class_key": "tele|",
+      "label_id": "tele-43e2a2b9cb",
+      "sw": "tele",
+      "en": "abundant",
+      "n_takes": 3
+    },
+    {
+      "index": 9,
+      "class_key": "kanga|2",
+      "label_id": "kanga-2-f5a097c237",
+      "sw": "kanga",
+      "en": "guinea fowl",
+      "n_takes": 3
+    },
+    {
+      "index": 10,
+      "class_key": "karoti|",
+      "label_id": "karoti-fa6984f788",
+      "sw": "karoti",
+      "en": "carrot",
+      "n_takes": 3
+    },
+    {
+      "index": 11,
+      "class_key": "kenge|",
+      "label_id": "kenge-bdb76f4b8a",
+      "sw": "kenge",
+      "en": "monitor lizard",
+      "n_takes": 3
+    },
+    {
+      "index": 12,
+      "class_key": "kipeuo|",
+      "label_id": "kipeuo-5840dbd4e0",
+      "sw": "kipeuo",
+      "en": "root",
+      "n_takes": 3
+    },
+    {
+      "index": 13,
+      "class_key": "puliza|",
+      "label_id": "puliza-ce6c22089b",
+      "sw": "puliza",
+      "en": "blow",
+      "n_takes": 3
+    },
+    {
+      "index": 14,
+      "class_key": "pakua|1",
+      "label_id": "pakua-1-e3de971ca8",
+      "sw": "pakua",
+      "en": "download",
+      "n_takes": 3
+    },
+    {
+      "index": 15,
+      "class_key": "kuni|",
+      "label_id": "kuni-a7a5362de2",
+      "sw": "kuni",
+      "en": "firewood",
+      "n_takes": 3
+    },
+    {
+      "index": 16,
+      "class_key": "shona|",
+      "label_id": "shona-d9226b4bbe",
+      "sw": "shona",
+      "en": "sew using a needle",
+      "n_takes": 3
+    },
+    {
+      "index": 17,
+      "class_key": "njegere|",
+      "label_id": "njegere-dee6a51e21",
+      "sw": "njegere",
+      "en": "peas",
+      "n_takes": 3
+    },
+    {
+      "index": 18,
+      "class_key": "bonde|",
+      "label_id": "bonde-a1e7b60fb0",
+      "sw": "bonde",
+      "en": "valley",
+      "n_takes": 3
+    },
+    {
+      "index": 19,
+      "class_key": "kapasita|",
+      "label_id": "kapasita-8c0e27d8f5",
+      "sw": "kapasita",
+      "en": "capacitor",
+      "n_takes": 3
+    },
+    {
+      "index": 20,
+      "class_key": "geji|",
+      "label_id": "geji-0f8a48e1ee",
+      "sw": "geji",
+      "en": "gauge",
+      "n_takes": 3
+    },
+    {
+      "index": 21,
+      "class_key": "kiko|",
+      "label_id": "kiko-40ab10c420",
+      "sw": "kiko",
+      "en": "smoking pipe",
+      "n_takes": 3
+    },
+    {
+      "index": 22,
+      "class_key": "kamba|2",
+      "label_id": "kamba-2-1a7ebe05e5",
+      "sw": "kamba",
+      "en": "rope",
+      "n_takes": 3
+    },
+    {
+      "index": 23,
+      "class_key": "kofia|1",
+      "label_id": "kofia-1-4242088632",
+      "sw": "kofia",
+      "en": "cap",
+      "n_takes": 3
+    },
+    {
+      "index": 24,
+      "class_key": "doa; baka|",
+      "label_id": "doa-baka-27d6706210",
+      "sw": "doa; baka",
+      "en": "stain",
+      "n_takes": 3
+    },
+    {
+      "index": 25,
+      "class_key": "takwimu|",
+      "label_id": "takwimu-4e969207bc",
+      "sw": "takwimu",
+      "en": "data",
+      "n_takes": 4
+    },
+    {
+      "index": 26,
+      "class_key": "kabichi|",
+      "label_id": "kabichi-7e1bba9305",
+      "sw": "kabichi",
+      "en": "cabbage",
+      "n_takes": 3
+    },
+    {
+      "index": 27,
+      "class_key": "godoro|",
+      "label_id": "godoro-7be00af937",
+      "sw": "godoro",
+      "en": "matress",
+      "n_takes": 3
+    },
+    {
+      "index": 28,
+      "class_key": "bomba|",
+      "label_id": "bomba-d306d0e081",
+      "sw": "bomba",
+      "en": "conduit",
+      "n_takes": 3
+    },
+    {
+      "index": 29,
+      "class_key": "kebo|",
+      "label_id": "kebo-c1c44ecb5e",
+      "sw": "kebo",
+      "en": "cable",
+      "n_takes": 3
+    },
+    {
+      "index": 30,
+      "class_key": "embe|",
+      "label_id": "embe-e8ceb784c3",
+      "sw": "embe",
+      "en": "mango",
+      "n_takes": 3
+    },
+    {
+      "index": 31,
+      "class_key": "msombo|",
+      "label_id": "msombo-f35d3fe4ad",
+      "sw": "msombo",
+      "en": "compound",
+      "n_takes": 3
+    },
+    {
+      "index": 32,
+      "class_key": "shoka|",
+      "label_id": "shoka-e85b2921b9",
+      "sw": "shoka",
+      "en": "axe",
+      "n_takes": 3
+    },
+    {
+      "index": 33,
+      "class_key": "chipsi|",
+      "label_id": "chipsi-2d4bc1030a",
+      "sw": "chipsi",
+      "en": "chips; fries",
+      "n_takes": 3
+    },
+    {
+      "index": 34,
+      "class_key": "kokoto|",
+      "label_id": "kokoto-8b221d974d",
+      "sw": "kokoto",
+      "en": "aggregate",
+      "n_takes": 3
+    },
+    {
+      "index": 35,
+      "class_key": "fukuza|",
+      "label_id": "fukuza-6eb0babdc6",
+      "sw": "fukuza",
+      "en": "dismiss",
+      "n_takes": 3
+    },
+    {
+      "index": 36,
+      "class_key": "kamba|1",
+      "label_id": "kamba-1-34b8147532",
+      "sw": "kamba",
+      "en": "prawn",
+      "n_takes": 3
+    },
+    {
+      "index": 37,
+      "class_key": "homoni|",
+      "label_id": "homoni-3a8426e1cc",
+      "sw": "homoni",
+      "en": "hormone",
+      "n_takes": 3
+    },
+    {
+      "index": 38,
+      "class_key": "kiti|",
+      "label_id": "kiti-108d145df7",
+      "sw": "kiti",
+      "en": "chair",
+      "n_takes": 3
+    },
+    {
+      "index": 39,
+      "class_key": "amita|",
+      "label_id": "amita-5c4f6731ab",
+      "sw": "amita",
+      "en": "ammeter",
+      "n_takes": 3
+    },
+    {
+      "index": 40,
+      "class_key": "ngumu|",
+      "label_id": "ngumu-e03029c6a7",
+      "sw": "ngumu",
+      "en": "hard",
+      "n_takes": 3
+    },
+    {
+      "index": 41,
+      "class_key": "fuma|",
+      "label_id": "fuma-bccfc5014e",
+      "sw": "fuma",
+      "en": "weave",
+      "n_takes": 3
+    },
+    {
+      "index": 42,
+      "class_key": "menya|",
+      "label_id": "menya-9a5aa56c0a",
+      "sw": "menya",
+      "en": "peel",
+      "n_takes": 3
+    },
+    {
+      "index": 43,
+      "class_key": "g-klempu|",
+      "label_id": "g-klempu-e635f8e0db",
+      "sw": "g-klempu",
+      "en": "g-clamp",
+      "n_takes": 3
+    },
+    {
+      "index": 44,
+      "class_key": "bohari|",
+      "label_id": "bohari-6047ff539e",
+      "sw": "bohari",
+      "en": "warehouse; godown",
+      "n_takes": 3
+    },
+    {
+      "index": 45,
+      "class_key": "klachi|",
+      "label_id": "klachi-a500e03f81",
+      "sw": "klachi",
+      "en": "clutch",
+      "n_takes": 3
+    },
+    {
+      "index": 46,
+      "class_key": "kipeo|",
+      "label_id": "kipeo-5428d6d714",
+      "sw": "kipeo",
+      "en": "exponent",
+      "n_takes": 3
+    },
+    {
+      "index": 47,
+      "class_key": "antena|",
+      "label_id": "antena-0d8966ee8c",
+      "sw": "antena",
+      "en": "antenna",
+      "n_takes": 3
+    },
+    {
+      "index": 48,
+      "class_key": "fumbo|2",
+      "label_id": "fumbo-2-3d3aae69c4",
+      "sw": "fumbo",
+      "en": "problem",
+      "n_takes": 3
+    },
+    {
+      "index": 49,
+      "class_key": "dagaa|",
+      "label_id": "dagaa-3ffbf8f186",
+      "sw": "dagaa",
+      "en": "sardine",
+      "n_takes": 3
+    }
+  ],
+  "thresholds": {
+    "min_confidence": 1.0,
+    "min_margin": 0.8,
+    "max_entropy": 0.2,
+    "temperature": 0.020003483713671912
+  },
+  "temperature": 0.020003483713671912,
+  "train_config": {
+    "classes": 50,
+    "train": 1208,
+    "val": 302,
+    "test": {
+      "acc": 1.0,
+      "macro_f1": 1.0,
+      "top3": 1.0
+    },
+    "backbone": "cnn_bigru",
+    "epochs_run": 43,
+    "best_epoch": 18,
+    "best_val_macro_f1": 1.0,
+    "seed": 42,
+    "min_takes": 3,
+    "seq_len": 64,
+    "feature_dim": 169,
+    "notes": "Closed-set augmented-view split: 12 views/clip, train/val/test views = 8/2/2. Views of the same recording appear in every split: this is NOT generalization.",
+    "elapsed_sec": 708.4
+  },
+  "mode": "retrieval",
+  "gallery_config": {
+    "n_gallery": 151,
+    "n_classes": 50,
+    "embedding_dim": 128,
+    "sim_threshold": 0.9,
+    "margin_threshold": 0.1,
+    "known_loo_accept_at_threshold": 0.9801324503311258,
+    "oov_far_at_threshold": 0.10666666666666667,
+    "oov_sample": 300,
+    "note": "class-level cosine; accept only if sim >= sim_threshold AND margin >= margin_threshold"
+  },
+  "notes": "Trained on DICTIONERY signer-only clips. Evaluation is same-signer repeatability unless a signer split was explicitly run."
+}

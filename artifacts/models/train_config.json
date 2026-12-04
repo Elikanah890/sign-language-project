@@ -1,0 +1,20 @@
+{
+  "classes": 50,
+  "train": 1208,
+  "val": 302,
+  "test": {
+    "acc": 1.0,
+    "macro_f1": 1.0,
+    "top3": 1.0
+  },
+  "backbone": "cnn_bigru",
+  "epochs_run": 43,
+  "best_epoch": 18,
+  "best_val_macro_f1": 1.0,
+  "seed": 42,
+  "min_takes": 3,
+  "seq_len": 64,
+  "feature_dim": 169,
+  "notes": "Closed-set augmented-view split: 12 views/clip, train/val/test views = 8/2/2. Views of the same recording appear in every split: this is NOT generalization.",
+  "elapsed_sec": 708.4
+}

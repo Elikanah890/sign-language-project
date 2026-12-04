@@ -1,0 +1,152 @@
+video_path,filename,class_key,label_id,display_sw,display_en,take_rank,feature_path
+data/DICTIONERY/A - 18 Sept 2020/amita (a) - ammeter.mp4,amita (a) - ammeter.mp4,amita|,amita-5c4f6731ab,amita,ammeter,0,amita-5c4f6731ab/e8c5c8d98c30fbb7.npy
+data/DICTIONERY/A - 18 Sept 2020/amita (b) - ammeter.mp4,amita (b) - ammeter.mp4,amita|,amita-5c4f6731ab,amita,ammeter,1,amita-5c4f6731ab/fec961e02cb0e947.npy
+data/DICTIONERY/A - 18 Sept 2020/amita (c) - ammeter.mp4,amita (c) - ammeter.mp4,amita|,amita-5c4f6731ab,amita,ammeter,2,amita-5c4f6731ab/4c6dad5c15837006.npy
+data/DICTIONERY/A - 18 Sept 2020/antena (a) - antenna.mp4,antena (a) - antenna.mp4,antena|,antena-0d8966ee8c,antena,antenna,0,antena-0d8966ee8c/3a02b630a78e3baf.npy
+data/DICTIONERY/A - 18 Sept 2020/antena (b) - antenna.mp4,antena (b) - antenna.mp4,antena|,antena-0d8966ee8c,antena,antenna,1,antena-0d8966ee8c/b539fa22fa1e4085.npy
+data/DICTIONERY/A - 18 Sept 2020/antena (c) - antenna.mp4,antena (c) - antenna.mp4,antena|,antena-0d8966ee8c,antena,antenna,2,antena-0d8966ee8c/21ebabb24e1ac9b8.npy
+data/DICTIONERY/B - 18 Sept 2020/bohari (a) - warehouse; godown.mp4,bohari (a) - warehouse; godown.mp4,bohari|,bohari-6047ff539e,bohari,warehouse; godown,0,bohari-6047ff539e/073d33b097b073ed.npy
+data/DICTIONERY/B - 18 Sept 2020/bohari (b) - warehouse; godown.mp4,bohari (b) - warehouse; godown.mp4,bohari|,bohari-6047ff539e,bohari,warehouse; godown,1,bohari-6047ff539e/14aa642aa7e9640f.npy
+data/DICTIONERY/B - 18 Sept 2020/bohari (c) - warehouse; godown.mp4,bohari (c) - warehouse; godown.mp4,bohari|,bohari-6047ff539e,bohari,warehouse; godown,2,bohari-6047ff539e/b8464bbc8a53b3c4.npy
+data/DICTIONERY/B - 18 Sept 2020/bomba (a) - conduit.mp4,bomba (a) - conduit.mp4,bomba|,bomba-d306d0e081,bomba,conduit,0,bomba-d306d0e081/77ca3c184a3508f7.npy
+data/DICTIONERY/B - 18 Sept 2020/bomba (b) - conduit.mp4,bomba (b) - conduit.mp4,bomba|,bomba-d306d0e081,bomba,conduit,1,bomba-d306d0e081/c72a559359d79f01.npy
+data/DICTIONERY/B - 18 Sept 2020/bomba (c) - conduit.mp4,bomba (c) - conduit.mp4,bomba|,bomba-d306d0e081,bomba,conduit,2,bomba-d306d0e081/a86b415c59fddb2b.npy
+data/DICTIONERY/B - 18 Sept 2020/bonde (a) - valley.mp4,bonde (a) - valley.mp4,bonde|,bonde-a1e7b60fb0,bonde,valley,0,bonde-a1e7b60fb0/60586b06ab9cde8b.npy
+data/DICTIONERY/B - 18 Sept 2020/bonde (b) - valley.mp4,bonde (b) - valley.mp4,bonde|,bonde-a1e7b60fb0,bonde,valley,1,bonde-a1e7b60fb0/68e891d938266988.npy
+data/DICTIONERY/B - 18 Sept 2020/bonde (c) - valley.mp4,bonde (c) - valley.mp4,bonde|,bonde-a1e7b60fb0,bonde,valley,2,bonde-a1e7b60fb0/6934b09e37a718c0.npy
+data/DICTIONERY/B - 18 Sept 2020/buruza (a) - drag.mp4,buruza (a) - drag.mp4,buruza|,buruza-2e9b1f30a8,buruza,drag,0,buruza-2e9b1f30a8/3319d764fb06502c.npy
+data/DICTIONERY/B - 18 Sept 2020/buruza (b) - drag.mp4,buruza (b) - drag.mp4,buruza|,buruza-2e9b1f30a8,buruza,drag,1,buruza-2e9b1f30a8/c5a9ec258a718abd.npy
+data/DICTIONERY/B - 18 Sept 2020/buruza (c) - drag.mp4,buruza (c) - drag.mp4,buruza|,buruza-2e9b1f30a8,buruza,drag,2,buruza-2e9b1f30a8/c05b6b2f672aaf87.npy
+data/DICTIONERY/C - 18 Sept 2020/chipsi (a) - chips; fries.mp4,chipsi (a) - chips; fries.mp4,chipsi|,chipsi-2d4bc1030a,chipsi,chips; fries,0,chipsi-2d4bc1030a/ffea6a3e1dbb7408.npy
+data/DICTIONERY/C - 18 Sept 2020/chipsi (b) - chips; fries.mp4,chipsi (b) - chips; fries.mp4,chipsi|,chipsi-2d4bc1030a,chipsi,chips; fries,1,chipsi-2d4bc1030a/69f0577c16008acc.npy
+data/DICTIONERY/C - 18 Sept 2020/chipsi (c) - chips; fries.mp4,chipsi (c) - chips; fries.mp4,chipsi|,chipsi-2d4bc1030a,chipsi,chips; fries,2,chipsi-2d4bc1030a/2a3e218a7f6db406.npy
+data/DICTIONERY/C - 18 Sept 2020/chui (a) - leopard.mp4,chui (a) - leopard.mp4,chui|,chui-afaf7f1d7b,chui,leopard,0,chui-afaf7f1d7b/c0d106b32f2ddf6f.npy
+data/DICTIONERY/C - 18 Sept 2020/chui (b) - leopard.mp4,chui (b) - leopard.mp4,chui|,chui-afaf7f1d7b,chui,leopard,1,chui-afaf7f1d7b/6e86355673b59758.npy
+data/DICTIONERY/C - 18 Sept 2020/chui (c) - leopard.mp4,chui (c) - leopard.mp4,chui|,chui-afaf7f1d7b,chui,leopard,2,chui-afaf7f1d7b/ea33b3329ea46eb9.npy
+data/DICTIONERY/D - 18 Sept 2020/dagaa (a) - sardine.mp4,dagaa (a) - sardine.mp4,dagaa|,dagaa-3ffbf8f186,dagaa,sardine,0,dagaa-3ffbf8f186/b514ef15bc824c8c.npy
+data/DICTIONERY/D - 18 Sept 2020/dagaa (b) - sardine.mp4,dagaa (b) - sardine.mp4,dagaa|,dagaa-3ffbf8f186,dagaa,sardine,1,dagaa-3ffbf8f186/341a938f04a7c718.npy
+data/DICTIONERY/D - 18 Sept 2020/dagaa (c) - sardine.mp4,dagaa (c) - sardine.mp4,dagaa|,dagaa-3ffbf8f186,dagaa,sardine,2,dagaa-3ffbf8f186/3759bbec530bb747.npy
+data/DICTIONERY/D - 18 Sept 2020/doa; baka (a) - stain.mp4,doa; baka (a) - stain.mp4,doa; baka|,doa-baka-27d6706210,doa; baka,stain,0,doa-baka-27d6706210/80286f79528795ce.npy
+data/DICTIONERY/D - 18 Sept 2020/doa; baka (b) - stain.mp4,doa; baka (b) - stain.mp4,doa; baka|,doa-baka-27d6706210,doa; baka,stain,1,doa-baka-27d6706210/3afad775b451f847.npy
+data/DICTIONERY/D - 18 Sept 2020/doa; baka (c) - stain.mp4,doa; baka (c) - stain.mp4,doa; baka|,doa-baka-27d6706210,doa; baka,stain,2,doa-baka-27d6706210/a362bd73e491f3f5.npy
+data/DICTIONERY/E - 18 Sept 2020/embe (a) - mango.mp4,embe (a) - mango.mp4,embe|,embe-e8ceb784c3,embe,mango,0,embe-e8ceb784c3/5ea6b2f998315cf5.npy
+data/DICTIONERY/E - 18 Sept 2020/embe (b) - mango.mp4,embe (b) - mango.mp4,embe|,embe-e8ceb784c3,embe,mango,1,embe-e8ceb784c3/cd314c61fef56214.npy
+data/DICTIONERY/E - 18 Sept 2020/embe (c) - mango.mp4,embe (c) - mango.mp4,embe|,embe-e8ceb784c3,embe,mango,2,embe-e8ceb784c3/70b2bb4b10e654a5.npy
+data/DICTIONERY/F - 18 Sept 2020/fukuza (a) - dismiss.mp4,fukuza (a) - dismiss.mp4,fukuza|,fukuza-6eb0babdc6,fukuza,dismiss,0,fukuza-6eb0babdc6/3f2d8b57f31bf94e.npy
+data/DICTIONERY/F - 18 Sept 2020/fukuza (b) - dismiss.mp4,fukuza (b) - dismiss.mp4,fukuza|,fukuza-6eb0babdc6,fukuza,dismiss,1,fukuza-6eb0babdc6/db174fa41604e569.npy
+data/DICTIONERY/F - 18 Sept 2020/fukuza (c) - dismiss.mp4,fukuza (c) - dismiss.mp4,fukuza|,fukuza-6eb0babdc6,fukuza,dismiss,2,fukuza-6eb0babdc6/15fdbcde45d1b980.npy
+data/DICTIONERY/F - 18 Sept 2020/fuma (a) - weave.mp4,fuma (a) - weave.mp4,fuma|,fuma-bccfc5014e,fuma,weave,0,fuma-bccfc5014e/63330ba5e8246743.npy
+data/DICTIONERY/F - 18 Sept 2020/fuma (b) - weave.mp4,fuma (b) - weave.mp4,fuma|,fuma-bccfc5014e,fuma,weave,1,fuma-bccfc5014e/3573d9ee34fef58c.npy
+data/DICTIONERY/F - 18 Sept 2020/fuma (c) - weave.mp4,fuma (c) - weave.mp4,fuma|,fuma-bccfc5014e,fuma,weave,2,fuma-bccfc5014e/c58e6988eff4dcb3.npy
+data/DICTIONERY/F - 18 Sept 2020/fumbo (2a) - problem.mp4,fumbo (2a) - problem.mp4,fumbo|2,fumbo-2-3d3aae69c4,fumbo,problem,0,fumbo-2-3d3aae69c4/7e9ee3b7a8a29681.npy
+data/DICTIONERY/F - 18 Sept 2020/fumbo (2b) - problem.mp4,fumbo (2b) - problem.mp4,fumbo|2,fumbo-2-3d3aae69c4,fumbo,problem,1,fumbo-2-3d3aae69c4/a5a5a2d718beb094.npy
+data/DICTIONERY/F - 18 Sept 2020/fumbo (2c) - problem.mp4,fumbo (2c) - problem.mp4,fumbo|2,fumbo-2-3d3aae69c4,fumbo,problem,2,fumbo-2-3d3aae69c4/45a059bf35d70425.npy
+data/DICTIONERY/G - 18 Sept 2020/g-klempu (a) - g-clamp.mp4,g-klempu (a) - g-clamp.mp4,g-klempu|,g-klempu-e635f8e0db,g-klempu,g-clamp,0,g-klempu-e635f8e0db/5e0341efea4c6413.npy
+data/DICTIONERY/G - 18 Sept 2020/g-klempu (b) - g-clamp.mp4,g-klempu (b) - g-clamp.mp4,g-klempu|,g-klempu-e635f8e0db,g-klempu,g-clamp,1,g-klempu-e635f8e0db/c62873c4fa1d03c2.npy
+data/DICTIONERY/G - 18 Sept 2020/g-klempu (c) - g-clamp.mp4,g-klempu (c) - g-clamp.mp4,g-klempu|,g-klempu-e635f8e0db,g-klempu,g-clamp,2,g-klempu-e635f8e0db/ab1b93774d5bbf7b.npy
+data/DICTIONERY/G - 18 Sept 2020/geji (a) - gauge.mp4,geji (a) - gauge.mp4,geji|,geji-0f8a48e1ee,geji,gauge,0,geji-0f8a48e1ee/4bcbeedc7bfc3508.npy
+data/DICTIONERY/G - 18 Sept 2020/geji (b) - gauge.mp4,geji (b) - gauge.mp4,geji|,geji-0f8a48e1ee,geji,gauge,1,geji-0f8a48e1ee/7492ce4bdd628d25.npy
+data/DICTIONERY/G - 18 Sept 2020/geji (c) - gauge.mp4,geji (c) - gauge.mp4,geji|,geji-0f8a48e1ee,geji,gauge,2,geji-0f8a48e1ee/1b2683c031ceb767.npy
+data/DICTIONERY/G - 18 Sept 2020/godoro (a) - matress.mp4,godoro (a) - matress.mp4,godoro|,godoro-7be00af937,godoro,matress,0,godoro-7be00af937/107c3ee1e8e32f8f.npy
+data/DICTIONERY/G - 18 Sept 2020/godoro (b) - matress.mp4,godoro (b) - matress.mp4,godoro|,godoro-7be00af937,godoro,matress,1,godoro-7be00af937/62fafbf427c18a01.npy
+data/DICTIONERY/G - 18 Sept 2020/godoro (c) - matress.mp4,godoro (c) - matress.mp4,godoro|,godoro-7be00af937,godoro,matress,2,godoro-7be00af937/a4e052aaaf501e1f.npy
+data/DICTIONERY/H - 18 Sept 2020/hamira (a) - yeast.mp4,hamira (a) - yeast.mp4,hamira|,hamira-7336534b93,hamira,yeast,0,hamira-7336534b93/c9530a7cd01c0f07.npy
+data/DICTIONERY/H - 18 Sept 2020/hamira (b) - yeast.mp4,hamira (b) - yeast.mp4,hamira|,hamira-7336534b93,hamira,yeast,1,hamira-7336534b93/595570d58961e079.npy
+data/DICTIONERY/H - 18 Sept 2020/hamira (c) - yeast.mp4,hamira (c) - yeast.mp4,hamira|,hamira-7336534b93,hamira,yeast,2,hamira-7336534b93/bb3c29273da4733c.npy
+data/DICTIONERY/H - 18 Sept 2020/haraka (a) - haste; hurry.mp4,haraka (a) - haste; hurry.mp4,haraka|,haraka-99da4b5c69,haraka,haste; hurry,0,haraka-99da4b5c69/1d8f64133f2b3ca6.npy
+data/DICTIONERY/H - 18 Sept 2020/haraka (b) - haste; hurry.mp4,haraka (b) - haste; hurry.mp4,haraka|,haraka-99da4b5c69,haraka,haste; hurry,1,haraka-99da4b5c69/3f3923419dfe4b80.npy
+data/DICTIONERY/H - 18 Sept 2020/haraka (c) - haste; hurry.mp4,haraka (c) - haste; hurry.mp4,haraka|,haraka-99da4b5c69,haraka,haste; hurry,2,haraka-99da4b5c69/880cbb07299fedd8.npy
+data/DICTIONERY/H - 18 Sept 2020/homoni (a) - hormone.mp4,homoni (a) - hormone.mp4,homoni|,homoni-3a8426e1cc,homoni,hormone,0,homoni-3a8426e1cc/26fca9dddd3c04a8.npy
+data/DICTIONERY/H - 18 Sept 2020/homoni (b) - hormone.mp4,homoni (b) - hormone.mp4,homoni|,homoni-3a8426e1cc,homoni,hormone,1,homoni-3a8426e1cc/0eef803353fb8d04.npy
+data/DICTIONERY/H - 18 Sept 2020/homoni (c) - hormone.mp4,homoni (c) - hormone.mp4,homoni|,homoni-3a8426e1cc,homoni,hormone,2,homoni-3a8426e1cc/3dcbdc13f13a4302.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kabichi (a) - cabbage.mp4,kabichi (a) - cabbage.mp4,kabichi|,kabichi-7e1bba9305,kabichi,cabbage,0,kabichi-7e1bba9305/5dcfa80da1dba8e7.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kabichi (b) - cabbage.mp4,kabichi (b) - cabbage.mp4,kabichi|,kabichi-7e1bba9305,kabichi,cabbage,1,kabichi-7e1bba9305/5bfe6a13f3d4e942.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kabichi (c) - cabbage.mp4,kabichi (c) - cabbage.mp4,kabichi|,kabichi-7e1bba9305,kabichi,cabbage,2,kabichi-7e1bba9305/3ffdbe48d99eb045.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (1a) - prawn.mp4,kamba (1a) - prawn.mp4,kamba|1,kamba-1-34b8147532,kamba,prawn,0,kamba-1-34b8147532/bec252e3210524a0.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (1b) - prawn.mp4,kamba (1b) - prawn.mp4,kamba|1,kamba-1-34b8147532,kamba,prawn,1,kamba-1-34b8147532/428e46e721d45952.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (1c) - crayfish.mp4,kamba (1c) - crayfish.mp4,kamba|1,kamba-1-34b8147532,kamba,crayfish,2,kamba-1-34b8147532/9413f9dcaa327c91.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (2a) - rope.mp4,kamba (2a) - rope.mp4,kamba|2,kamba-2-1a7ebe05e5,kamba,rope,0,kamba-2-1a7ebe05e5/09408e6e44101f50.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (2b) - rope.mp4,kamba (2b) - rope.mp4,kamba|2,kamba-2-1a7ebe05e5,kamba,rope,1,kamba-2-1a7ebe05e5/601afb395efe8fcf.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kamba (2c) - rope.mp4,kamba (2c) - rope.mp4,kamba|2,kamba-2-1a7ebe05e5,kamba,rope,2,kamba-2-1a7ebe05e5/6e438e3221e07015.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kanga (2a) - guinea fowl.mp4,kanga (2a) - guinea fowl.mp4,kanga|2,kanga-2-f5a097c237,kanga,guinea fowl,0,kanga-2-f5a097c237/0762f47648162f5f.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kanga (2b) - guinea fowl.mp4,kanga (2b) - guinea fowl.mp4,kanga|2,kanga-2-f5a097c237,kanga,guinea fowl,1,kanga-2-f5a097c237/35efa01332dfd62f.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kanga (2c) - guinea fowl.mp4,kanga (2c) - guinea fowl.mp4,kanga|2,kanga-2-f5a097c237,kanga,guinea fowl,2,kanga-2-f5a097c237/c5fd2c15cddd5687.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kapasita (a) - capacitor.mp4,kapasita (a) - capacitor.mp4,kapasita|,kapasita-8c0e27d8f5,kapasita,capacitor,0,kapasita-8c0e27d8f5/818dac8ebe8c1e97.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kapasita (b) - capacitor.mp4,kapasita (b) - capacitor.mp4,kapasita|,kapasita-8c0e27d8f5,kapasita,capacitor,1,kapasita-8c0e27d8f5/8ac944f4981cbe58.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kapasita (c) - capacitor.mp4,kapasita (c) - capacitor.mp4,kapasita|,kapasita-8c0e27d8f5,kapasita,capacitor,2,kapasita-8c0e27d8f5/9138d5808511ec9f.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karatasi (a) - paper.mp4,karatasi (a) - paper.mp4,karatasi|,karatasi-b07fd47eda,karatasi,paper,0,karatasi-b07fd47eda/73a65edcd921c3b0.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karatasi (b) - paper.mp4,karatasi (b) - paper.mp4,karatasi|,karatasi-b07fd47eda,karatasi,paper,1,karatasi-b07fd47eda/ba44655971a30501.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karatasi (c) - paper.mp4,karatasi (c) - paper.mp4,karatasi|,karatasi-b07fd47eda,karatasi,paper,2,karatasi-b07fd47eda/1b70e96dc9a3e9b1.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karoti (a) - carrot.mp4,karoti (a) - carrot.mp4,karoti|,karoti-fa6984f788,karoti,carrot,0,karoti-fa6984f788/b08fa5503580637b.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karoti (b) - carrot.mp4,karoti (b) - carrot.mp4,karoti|,karoti-fa6984f788,karoti,carrot,1,karoti-fa6984f788/b812e3cdcd21f605.npy
+data/DICTIONERY/K1 - 22 Sept 2020/karoti (c) - carrot.mp4,karoti (c) - carrot.mp4,karoti|,karoti-fa6984f788,karoti,carrot,2,karoti-fa6984f788/50bc54cc4adffcac.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kebo (a) - cable.mp4,kebo (a) - cable.mp4,kebo|,kebo-c1c44ecb5e,kebo,cable,0,kebo-c1c44ecb5e/8761a81bf719a9bc.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kebo (b) - cable.mp4,kebo (b) - cable.mp4,kebo|,kebo-c1c44ecb5e,kebo,cable,1,kebo-c1c44ecb5e/fe6fd06584ea1d15.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kebo (c) - cable.mp4,kebo (c) - cable.mp4,kebo|,kebo-c1c44ecb5e,kebo,cable,2,kebo-c1c44ecb5e/51b75b18e46b0689.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kenge (a) - monitor lizard.mp4,kenge (a) - monitor lizard.mp4,kenge|,kenge-bdb76f4b8a,kenge,monitor lizard,0,kenge-bdb76f4b8a/5f587d4eade64a74.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kenge (b) - monitor lizard.mp4,kenge (b) - monitor lizard.mp4,kenge|,kenge-bdb76f4b8a,kenge,monitor lizard,1,kenge-bdb76f4b8a/b3a6dac3581af68d.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kenge (c) - monitor lizard.mp4,kenge (c) - monitor lizard.mp4,kenge|,kenge-bdb76f4b8a,kenge,monitor lizard,2,kenge-bdb76f4b8a/31f9e27b86201106.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiko (a) - smoking pipe.mp4,kiko (a) - smoking pipe.mp4,kiko|,kiko-40ab10c420,kiko,smoking pipe,0,kiko-40ab10c420/a66652e593f704c7.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiko (b) - smoking pipe.mp4,kiko (b) - smoking pipe.mp4,kiko|,kiko-40ab10c420,kiko,smoking pipe,1,kiko-40ab10c420/e434f3c31e57aaf9.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiko (c) - smoking pipe.mp4,kiko (c) - smoking pipe.mp4,kiko|,kiko-40ab10c420,kiko,smoking pipe,2,kiko-40ab10c420/c584a58c2464182a.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeo (a) - exponent.mp4,kipeo (a) - exponent.mp4,kipeo|,kipeo-5428d6d714,kipeo,exponent,0,kipeo-5428d6d714/0a4f081eac127c9b.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeo (b) - exponent.mp4,kipeo (b) - exponent.mp4,kipeo|,kipeo-5428d6d714,kipeo,exponent,1,kipeo-5428d6d714/94191702e1c05ec2.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeo (c) - exponent.mp4,kipeo (c) - exponent.mp4,kipeo|,kipeo-5428d6d714,kipeo,exponent,2,kipeo-5428d6d714/b547ad41659ed8cd.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeuo (a) - root.mp4,kipeuo (a) - root.mp4,kipeuo|,kipeuo-5840dbd4e0,kipeuo,root,0,kipeuo-5840dbd4e0/a4766e73215c0865.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeuo (b) - root.mp4,kipeuo (b) - root.mp4,kipeuo|,kipeuo-5840dbd4e0,kipeuo,root,1,kipeuo-5840dbd4e0/c7df0f19a574ebac.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kipeuo (c) - root.mp4,kipeuo (c) - root.mp4,kipeuo|,kipeuo-5840dbd4e0,kipeuo,root,2,kipeuo-5840dbd4e0/f5be154d85460832.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiti (a) - chair.mp4,kiti (a) - chair.mp4,kiti|,kiti-108d145df7,kiti,chair,0,kiti-108d145df7/50ba4b4ef93d7b1e.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiti (b) - chair.mp4,kiti (b) - chair.mp4,kiti|,kiti-108d145df7,kiti,chair,1,kiti-108d145df7/9f935420ea1df7ae.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kiti (c) - chair.mp4,kiti (c) - chair.mp4,kiti|,kiti-108d145df7,kiti,chair,2,kiti-108d145df7/0fa24ad0d9340a81.npy
+data/DICTIONERY/K1 - 22 Sept 2020/klachi (a) - clutch.mp4,klachi (a) - clutch.mp4,klachi|,klachi-a500e03f81,klachi,clutch,0,klachi-a500e03f81/6f3bfe27486b4f7a.npy
+data/DICTIONERY/K1 - 22 Sept 2020/klachi (b) - clutch.mp4,klachi (b) - clutch.mp4,klachi|,klachi-a500e03f81,klachi,clutch,1,klachi-a500e03f81/a7eca21c1915871d.npy
+data/DICTIONERY/K1 - 22 Sept 2020/klachi (c) - clutch.mp4,klachi (c) - clutch.mp4,klachi|,klachi-a500e03f81,klachi,clutch,2,klachi-a500e03f81/277e4f8fc21fbab5.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kofia (1a) - cap.mp4,kofia (1a) - cap.mp4,kofia|1,kofia-1-4242088632,kofia,cap,0,kofia-1-4242088632/7155d091952ce4c2.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kofia (1b) - hat.mp4,kofia (1b) - hat.mp4,kofia|1,kofia-1-4242088632,kofia,hat,1,kofia-1-4242088632/651338bf48651476.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kofia (1c) - helmet.mp4,kofia (1c) - helmet.mp4,kofia|1,kofia-1-4242088632,kofia,helmet,2,kofia-1-4242088632/c93d95037f55952c.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kokoto (a) - aggregate.mp4,kokoto (a) - aggregate.mp4,kokoto|,kokoto-8b221d974d,kokoto,aggregate,0,kokoto-8b221d974d/3a6a10bae1b9db47.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kokoto (b) - aggregate.mp4,kokoto (b) - aggregate.mp4,kokoto|,kokoto-8b221d974d,kokoto,aggregate,1,kokoto-8b221d974d/810a861fa9a67205.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kokoto (c) - aggregate.mp4,kokoto (c) - aggregate.mp4,kokoto|,kokoto-8b221d974d,kokoto,aggregate,2,kokoto-8b221d974d/7b95c8953a8734a2.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kufuli (a) - padlock.mp4,kufuli (a) - padlock.mp4,kufuli|,kufuli-b6e7cb4fa5,kufuli,padlock,0,kufuli-b6e7cb4fa5/3b6564d43bdf635b.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kufuli (b) - padlock.mp4,kufuli (b) - padlock.mp4,kufuli|,kufuli-b6e7cb4fa5,kufuli,padlock,1,kufuli-b6e7cb4fa5/c2eb94576fcfb682.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kufuli (c) - padlock.mp4,kufuli (c) - padlock.mp4,kufuli|,kufuli-b6e7cb4fa5,kufuli,padlock,2,kufuli-b6e7cb4fa5/5e7f41b8a1b64b51.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kuni (a) - firewood.mp4,kuni (a) - firewood.mp4,kuni|,kuni-a7a5362de2,kuni,firewood,0,kuni-a7a5362de2/ce4285da429dde9c.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kuni (b) - firewood.mp4,kuni (b) - firewood.mp4,kuni|,kuni-a7a5362de2,kuni,firewood,1,kuni-a7a5362de2/f966312892fabaad.npy
+data/DICTIONERY/K1 - 22 Sept 2020/kuni (c) - firewood.mp4,kuni (c) - firewood.mp4,kuni|,kuni-a7a5362de2,kuni,firewood,2,kuni-a7a5362de2/2ff489ad6e13f91e.npy
+data/DICTIONERY/L - 22 Sept 2020/latitudo (a) - latitude.mp4,latitudo (a) - latitude.mp4,latitudo|,latitudo-23b1b9696d,latitudo,latitude,0,latitudo-23b1b9696d/df2894dbae006afc.npy
+data/DICTIONERY/L - 22 Sept 2020/latitudo - latitude.mp4,latitudo - latitude.mp4,latitudo|,latitudo-23b1b9696d,latitudo,latitude,1,latitudo-23b1b9696d/cc932d4a8dd560bc.npy
+data/DICTIONERY/L - 22 Sept 2020/latitudo (b) - latitude.mp4,latitudo (b) - latitude.mp4,latitudo|,latitudo-23b1b9696d,latitudo,latitude,2,latitudo-23b1b9696d/553b2e26e728e04a.npy
+data/DICTIONERY/M - 18 Oct 2020/menya (a) - peel.mp4,menya (a) - peel.mp4,menya|,menya-9a5aa56c0a,menya,peel,0,menya-9a5aa56c0a/f9343e78c767e133.npy
+data/DICTIONERY/M - 18 Oct 2020/menya (b) - peel.mp4,menya (b) - peel.mp4,menya|,menya-9a5aa56c0a,menya,peel,1,menya-9a5aa56c0a/9cf4f2a578a90ace.npy
+data/DICTIONERY/M - 18 Oct 2020/menya (c) - peel.mp4,menya (c) - peel.mp4,menya|,menya-9a5aa56c0a,menya,peel,2,menya-9a5aa56c0a/d4a7101167378371.npy
+data/DICTIONERY/M - 18 Oct 2020/msombo (a) - compound.mp4,msombo (a) - compound.mp4,msombo|,msombo-f35d3fe4ad,msombo,compound,0,msombo-f35d3fe4ad/7b92ebaf0856e83a.npy
+data/DICTIONERY/M - 18 Oct 2020/msombo - coordination.mp4,msombo - coordination.mp4,msombo|,msombo-f35d3fe4ad,msombo,coordination,1,msombo-f35d3fe4ad/13a79d755384fa70.npy
+data/DICTIONERY/M - 18 Oct 2020/msombo (b) - compound.mp4,msombo (b) - compound.mp4,msombo|,msombo-f35d3fe4ad,msombo,compound,2,msombo-f35d3fe4ad/bc7f93bb19e701a3.npy
+data/DICTIONERY/N - 24 Sept 2020/ngumu (a) - hard.mp4,ngumu (a) - hard.mp4,ngumu|,ngumu-e03029c6a7,ngumu,hard,0,ngumu-e03029c6a7/cd3b8aade66a343f.npy
+data/DICTIONERY/N - 24 Sept 2020/ngumu (b) - hard.mp4,ngumu (b) - hard.mp4,ngumu|,ngumu-e03029c6a7,ngumu,hard,1,ngumu-e03029c6a7/a4f4f435a428bc90.npy
+data/DICTIONERY/N - 24 Sept 2020/ngumu (c) - hard.mp4,ngumu (c) - hard.mp4,ngumu|,ngumu-e03029c6a7,ngumu,hard,2,ngumu-e03029c6a7/f3b1e4df0427714c.npy
+data/DICTIONERY/N - 24 Sept 2020/njegere (a) - peas.mp4,njegere (a) - peas.mp4,njegere|,njegere-dee6a51e21,njegere,peas,0,njegere-dee6a51e21/31cf7600bf4e1a80.npy
+data/DICTIONERY/N - 24 Sept 2020/njegere (b) - peas.mp4,njegere (b) - peas.mp4,njegere|,njegere-dee6a51e21,njegere,peas,1,njegere-dee6a51e21/100079d0b868052f.npy
+data/DICTIONERY/N - 24 Sept 2020/njegere (c) - peas.mp4,njegere (c) - peas.mp4,njegere|,njegere-dee6a51e21,njegere,peas,2,njegere-dee6a51e21/b947caeb409492f2.npy
+data/DICTIONERY/P - 04 Oct 2020/pakua (1a) - download.mp4,pakua (1a) - download.mp4,pakua|1,pakua-1-e3de971ca8,pakua,download,0,pakua-1-e3de971ca8/f50b0e61e707f75b.npy
+data/DICTIONERY/P - 04 Oct 2020/pakua (1b) - download.mp4,pakua (1b) - download.mp4,pakua|1,pakua-1-e3de971ca8,pakua,download,1,pakua-1-e3de971ca8/2f700fd502ce193c.npy
+data/DICTIONERY/P - 04 Oct 2020/pakua (1c) - download.mp4,pakua (1c) - download.mp4,pakua|1,pakua-1-e3de971ca8,pakua,download,2,pakua-1-e3de971ca8/22db596bd9a7d474.npy
+data/DICTIONERY/P - 04 Oct 2020/puliza (a) - blow.mp4,puliza (a) - blow.mp4,puliza|,puliza-ce6c22089b,puliza,blow,0,puliza-ce6c22089b/87c25626201906da.npy
+data/DICTIONERY/P - 04 Oct 2020/puliza (b) - blow.mp4,puliza (b) - blow.mp4,puliza|,puliza-ce6c22089b,puliza,blow,1,puliza-ce6c22089b/c1ae2920e3a664da.npy
+data/DICTIONERY/P - 04 Oct 2020/puliza (c) - blow.mp4,puliza (c) - blow.mp4,puliza|,puliza-ce6c22089b,puliza,blow,2,puliza-ce6c22089b/dee60e69199c9bbc.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shoka (a) - axe.mp4,shoka (a) - axe.mp4,shoka|,shoka-e85b2921b9,shoka,axe,0,shoka-e85b2921b9/e59bbee7deb208e8.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shoka (b) - axe.mp4,shoka (b) - axe.mp4,shoka|,shoka-e85b2921b9,shoka,axe,1,shoka-e85b2921b9/8f126ea29c62daaf.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shoka (c) - axe.mp4,shoka (c) - axe.mp4,shoka|,shoka-e85b2921b9,shoka,axe,2,shoka-e85b2921b9/c09a503623a5034c.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shona (a) - sew using a needle.mp4,shona (a) - sew using a needle.mp4,shona|,shona-d9226b4bbe,shona,sew using a needle,0,shona-d9226b4bbe/447f545237acf0a5.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shona (b) - stitch.mp4,shona (b) - stitch.mp4,shona|,shona-d9226b4bbe,shona,stitch,1,shona-d9226b4bbe/13a747bfa12ef258.npy
+data/DICTIONERY/S1 - 04 Oct 2020/shona (c) - sew.mp4,shona (c) - sew.mp4,shona|,shona-d9226b4bbe,shona,sew,2,shona-d9226b4bbe/1873e4a94460b515.npy
+data/DICTIONERY/T - 07 Sept 2020/takwimu (a) - data.mp4,takwimu (a) - data.mp4,takwimu|,takwimu-4e969207bc,takwimu,data,0,takwimu-4e969207bc/114680c79e1441f0.npy
+data/DICTIONERY/T - 07 Sept 2020/takwimu - statistics.mp4,takwimu - statistics.mp4,takwimu|,takwimu-4e969207bc,takwimu,statistics,1,takwimu-4e969207bc/e2c5acbf8f4007a6.npy
+data/DICTIONERY/T - 07 Sept 2020/takwimu (b) - data.mp4,takwimu (b) - data.mp4,takwimu|,takwimu-4e969207bc,takwimu,data,2,takwimu-4e969207bc/b5fd174934fcdbd2.npy
+data/DICTIONERY/T - 07 Sept 2020/takwimu (c) - data.mp4,takwimu (c) - data.mp4,takwimu|,takwimu-4e969207bc,takwimu,data,3,takwimu-4e969207bc/c6d2f5d7720cac23.npy
+data/DICTIONERY/T - 07 Sept 2020/tele (a) - abundant.mp4,tele (a) - abundant.mp4,tele|,tele-43e2a2b9cb,tele,abundant,0,tele-43e2a2b9cb/49a161c823974f4e.npy
+data/DICTIONERY/T - 07 Sept 2020/tele (b) - abundant.mp4,tele (b) - abundant.mp4,tele|,tele-43e2a2b9cb,tele,abundant,1,tele-43e2a2b9cb/a5e4c23d25350dff.npy
+data/DICTIONERY/T - 07 Sept 2020/tele (c) - abundant.mp4,tele (c) - abundant.mp4,tele|,tele-43e2a2b9cb,tele,abundant,2,tele-43e2a2b9cb/7e5c68caa303cf48.npy
+data/DICTIONERY/U - 07 Oct 2020/umande (a) - dew.mp4,umande (a) - dew.mp4,umande|,umande-9342d16e58,umande,dew,0,umande-9342d16e58/9a515b1d3baffd67.npy
+data/DICTIONERY/U - 07 Oct 2020/umande (b) - dew.mp4,umande (b) - dew.mp4,umande|,umande-9342d16e58,umande,dew,1,umande-9342d16e58/6d871261e28172dc.npy
+data/DICTIONERY/U - 07 Oct 2020/umande (c) - dew.mp4,umande (c) - dew.mp4,umande|,umande-9342d16e58,umande,dew,2,umande-9342d16e58/d6581ba5931da238.npy

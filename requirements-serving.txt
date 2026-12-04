@@ -1,0 +1,16 @@
+# Minimal runtime for serving the prototype (no training / no torch).
+#   python3 -m venv venv && . venv/bin/activate
+#   pip install -r requirements-serving.txt
+numpy==1.26.4
+pandas>=3.0
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+onnxruntime>=1.18
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+faiss-cpu>=1.8
+PyYAML>=6.0
+# tests (optional)
+httpx>=0.27
+pytest>=8.0

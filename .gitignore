@@ -1,0 +1,35 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime output / secrets
+logs/
+.env
+data/DICTIONERY
+DICTIONARYY/
+
+# Dataset + heavy intermediates (never commit; not needed to run the app)
+data/collected/
+artifacts/landmarks_norm/*
+artifacts/landmarks_norm_v2/
+artifacts/landmarks_full/
+artifacts/models_smoke/
+artifacts/reports/*
+# >100 MB files cannot go to GitHub; the compact hands-only index replaces the
+# full sequence in git (see src/direct_match.py, HANDS_SEQ_FILE)
+artifacts/models_full/full_direct_seq.npy
+artifacts/models_full/full_direct.faiss
+artifacts/models_full/best*.pt
+
+# Frontend build output + fetched MediaPipe assets (restored by install scripts)
+frontend/node_modules/
+frontend/dist/
+frontend/public/mediapipe/wasm/
+frontend/public/models/*.task
+frontend/tsconfig.tsbuildinfo
+
+# Tooling output
+.playwright-mcp/
